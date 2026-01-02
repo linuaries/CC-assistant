@@ -1,0 +1,10 @@
+[Unit]
+Description=Trigger Claude Code Activation at 10:00 UTC+8
+
+[Timer]
+OnCalendar=*-*-* 10:00:00
+Persistent=true
+Unit=claude-activation@10:00.service
+
+[Install]
+WantedBy=timers.target

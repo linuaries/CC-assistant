@@ -1,0 +1,17 @@
+[Unit]
+Description=Claude Code Activation for schedule %i
+Documentation=file:///home/aistudio/AGENTs/CC-assistant/README.md
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /home/aistudio/AGENTs/CC-assistant/claude-activate.py %i
+StandardOutput=append:/var/log/claude-automation.log
+StandardError=append:/var/log/claude-automation.log
+Restart=no
+TimeoutStartSec=30
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=default.target

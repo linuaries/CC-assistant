@@ -1,0 +1,12 @@
+[run]
+source = .
+omit = 
+    tests/*
+    */venv/*
+    */__pycache__/*
+    .venv/*
+
+[report]
+precision = 2
+show_missing = True
+skip_covered = False
